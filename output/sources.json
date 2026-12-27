@@ -4,6 +4,10 @@
     "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
   },
   {
+    "name": "AWAvenue Ads Rule",
+    "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+  },
+  {
     "name": "Yoyo",
     "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext"
   },
